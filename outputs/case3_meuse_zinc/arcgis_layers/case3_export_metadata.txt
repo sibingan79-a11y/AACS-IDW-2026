@@ -1,0 +1,31 @@
+Case 3 Meuse zinc representative ArcGIS export
+======================================================================
+
+Representative repeat_id: 12
+CRS: EPSG:28992 / Amersfoort RD New
+Training points: 40
+Validation points: 115
+Activated anomalies: 4
+High-value gate H: 793.600000 mg/kg
+Background threshold for high-domain masks: 442.833333 mg/kg
+Raster cell size: dx=40.000 m, dy=40.000 m
+Raster shape: (104, 78)
+
+Raster value ranges:
+Standard IDW zinc: min=134.884171, max=1831.513184
+AACS-IDW zinc: min=134.047302, max=1831.602417
+Standard minus AACS: min=-2.388663, max=113.680321
+
+Recommended Figure 8 panels:
+(a) case3_standard_idw_zinc.tif
+(b) case3_aacs_idw_zinc.tif
+(c) case3_difference_standard_minus_aacs.tif
+(d) case3_standard_high_domain.shp + case3_aacs_high_domain.shp overlay
+
+Suggested symbology:
+- Standard/AACS zinc rasters: same color ramp and same class breaks.
+- Difference raster: diverging ramp centered at 0 if negative values exist.
+- Standard high domain: red solid outline, no fill.
+- AACS high domain: blue dashed outline, no fill.
+- Training points: black small circles.
+- Activated anomalies: red triangles or stars.

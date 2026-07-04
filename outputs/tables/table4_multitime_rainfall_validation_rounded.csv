@@ -1,0 +1,5 @@
+﻿case,description,time,station_count,max_rainfall,mean_rainfall,nonzero_count,activated_anomaly_count,activated_station_names,activated_values,method,component_area_km2,far_field_leakage_area_km2,leakage_ratio,peak_preservation_ratio,component_area_reduction_pct,far_field_leakage_area_reduction_pct,leakage_ratio_reduction_pct
+Case 1,Strong localized extreme rainfall,2025-09-24 20:00:00,33,40.5,4.967,29,4,东莞; 中山; 茂名; 电白,8.30; 9.30; 40.50; 34.10,Standard IDW,170650.0,75300.0,0.4413,0.9926,,,
+Case 1,Strong localized extreme rainfall,2025-09-24 20:00:00,33,40.5,4.967,29,4,东莞; 中山; 茂名; 电白,8.30; 9.30; 40.50; 34.10,AACS-IDW,100975.0,19775.0,0.1958,0.9925,40.83,73.74,55.62
+Case 2,Additional multi-extreme rainfall time slice,2025-09-24 18:00:00,33,24.6,3.103,30,6,乐昌; 和平; 花都; 广州; 新会; 电白,7.60; 11.60; 6.80; 6.40; 24.60; 6.90,Standard IDW,292700.0,72825.0,0.2488,0.9907,,,
+Case 2,Additional multi-extreme rainfall time slice,2025-09-24 18:00:00,33,24.6,3.103,30,6,乐昌; 和平; 花都; 广州; 新会; 电白,7.60; 11.60; 6.80; 6.40; 24.60; 6.90,AACS-IDW,236925.0,42550.0,0.1796,0.9904,19.06,41.57,27.82

@@ -1,0 +1,32 @@
+Projected Rasterio AACS-IDW export metadata
+============================================================
+Selected time: 2025-09-24 20:00:00
+Target CRS: EPSG:32649
+Cell size: 500 m
+Raster size: 1547 x 1182
+Activated anomalies: 4
+High-value gate threshold: 5.300000000000001
+Background threshold: 2.472413793103448
+
+AACS-IDW parameters:
+POWER: 2.0
+K_LOCAL: 5
+T_ANOMALY: 2.0
+HIGH_QUANTILE: 0.8
+LAMBDA_SCALE: 2.5
+ALPHA_MIN: 0.6
+ETA: 0.5
+CORE_RATIO: 0.5
+
+Output rasters:
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\standard_idw_20250924_2000.tif
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\aacs_idw_20250924_2000.tif
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\difference_standard_minus_aacs_20250924_2000.tif
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\high_mask_standard_background_20250924_2000.tif
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\high_mask_aacs_background_20250924_2000.tif
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\high_mask_standard_5mm_20250924_2000.tif
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\high_mask_aacs_5mm_20250924_2000.tif
+
+Output shapefiles:
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\stations_20250924_2000.shp
+C:\Users\China\Desktop\小论文\AACS_IDW_2026\AACS_IDW_2026\outputs\arcgis_tif_projected\anomalies_20250924_2000.shp

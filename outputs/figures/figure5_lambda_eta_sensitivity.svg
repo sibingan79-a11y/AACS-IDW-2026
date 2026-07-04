@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="420" viewBox="0 0 980 420">
+<rect width="100%" height="100%" fill="white"/>
+<rect x="95" y="65" width="370" height="260" fill="white" stroke="black" stroke-width="1.2"/>
+<text x="95" y="53" font-family="Times New Roman" font-size="16" font-weight="bold">(a)</text>
+<line x1="95" y1="325.00" x2="465" y2="325.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="95" y1="325.00" x2="90" y2="325.00" stroke="black" stroke-width="1.0"/>
+<text x="86" y="329.00" text-anchor="end" font-family="Times New Roman" font-size="12">1.764</text>
+<line x1="95" y1="260.00" x2="465" y2="260.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="95" y1="260.00" x2="90" y2="260.00" stroke="black" stroke-width="1.0"/>
+<text x="86" y="264.00" text-anchor="end" font-family="Times New Roman" font-size="12">1.768</text>
+<line x1="95" y1="195.00" x2="465" y2="195.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="95" y1="195.00" x2="90" y2="195.00" stroke="black" stroke-width="1.0"/>
+<text x="86" y="199.00" text-anchor="end" font-family="Times New Roman" font-size="12">1.772</text>
+<line x1="95" y1="130.00" x2="465" y2="130.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="95" y1="130.00" x2="90" y2="130.00" stroke="black" stroke-width="1.0"/>
+<text x="86" y="134.00" text-anchor="end" font-family="Times New Roman" font-size="12">1.777</text>
+<line x1="95" y1="65.00" x2="465" y2="65.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="95" y1="65.00" x2="90" y2="65.00" stroke="black" stroke-width="1.0"/>
+<text x="86" y="69.00" text-anchor="end" font-family="Times New Roman" font-size="12">1.781</text>
+<line x1="95.00" y1="325" x2="95.00" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="95.00" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">1.0</text>
+<line x1="187.50" y1="325" x2="187.50" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="187.50" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">1.5</text>
+<line x1="280.00" y1="325" x2="280.00" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="280.00" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">2.0</text>
+<line x1="372.50" y1="325" x2="372.50" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="372.50" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">2.5</text>
+<line x1="465.00" y1="325" x2="465.00" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="465.00" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">3.0</text>
+<line x1="95" y1="272.63" x2="465" y2="272.63" stroke="#777777" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="462" y="267.63" text-anchor="end" font-family="Times New Roman" font-size="11" fill="#555555">Standard IDW</text>
+<polyline points="95.00,95.00 187.50,243.68 280.00,268.55 372.50,270.84 465.00,270.82" fill="none" stroke="#1F77B4" stroke-width="2.0"/>
+<circle cx="95.00" cy="95.00" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="187.50" cy="243.68" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="280.00" cy="268.55" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="372.50" cy="270.84" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="465.00" cy="270.82" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<polyline points="95.00,96.99 187.50,245.00 280.00,270.75 372.50,274.38 465.00,275.03" fill="none" stroke="#2CA02C" stroke-width="2.0"/>
+<circle cx="95.00" cy="96.99" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="187.50" cy="245.00" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="280.00" cy="270.75" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="372.50" cy="274.38" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="465.00" cy="275.03" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<polyline points="95.00,102.70 187.50,250.56 280.00,276.51 372.50,280.41 465.00,280.98" fill="none" stroke="#FF7F0E" stroke-width="2.0"/>
+<circle cx="95.00" cy="102.70" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="187.50" cy="250.56" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="280.00" cy="276.51" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="372.50" cy="280.41" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="465.00" cy="280.98" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<polyline points="95.00,108.19 187.50,256.14 280.00,282.19 372.50,286.10 465.00,286.46" fill="none" stroke="#9467BD" stroke-width="2.0"/>
+<circle cx="95.00" cy="108.19" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="187.50" cy="256.14" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="280.00" cy="282.19" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="372.50" cy="286.10" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="465.00" cy="286.46" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<polyline points="95.00,116.70 187.50,264.86 280.00,291.13 372.50,295.00 465.00,295.00" fill="none" stroke="#D62728" stroke-width="2.0"/>
+<circle cx="95.00" cy="116.70" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="187.50" cy="264.86" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="280.00" cy="291.13" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="372.50" cy="295.00" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="465.00" cy="295.00" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="372.50" cy="274.38" r="6.0" fill="none" stroke="black" stroke-width="2.0"/>
+<text x="380.50" y="266.38" font-family="Times New Roman" font-size="11" fill="black">Selected</text>
+<text x="280.0" y="371" text-anchor="middle" font-family="Times New Roman" font-size="14" font-weight="bold">lambda</text>
+<text x="45" y="195.0" text-anchor="middle" font-family="Times New Roman" font-size="14" font-weight="bold" transform="rotate(-90, 45, 195.0)">Time-mean RMSE</text>
+<rect x="555" y="65" width="370" height="260" fill="white" stroke="black" stroke-width="1.2"/>
+<text x="555" y="53" font-family="Times New Roman" font-size="16" font-weight="bold">(b)</text>
+<line x1="555" y1="325.00" x2="925" y2="325.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="555" y1="325.00" x2="550" y2="325.00" stroke="black" stroke-width="1.0"/>
+<text x="546" y="329.00" text-anchor="end" font-family="Times New Roman" font-size="12">0.937</text>
+<line x1="555" y1="260.00" x2="925" y2="260.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="555" y1="260.00" x2="550" y2="260.00" stroke="black" stroke-width="1.0"/>
+<text x="546" y="264.00" text-anchor="end" font-family="Times New Roman" font-size="12">0.960</text>
+<line x1="555" y1="195.00" x2="925" y2="195.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="555" y1="195.00" x2="550" y2="195.00" stroke="black" stroke-width="1.0"/>
+<text x="546" y="199.00" text-anchor="end" font-family="Times New Roman" font-size="12">0.983</text>
+<line x1="555" y1="130.00" x2="925" y2="130.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="555" y1="130.00" x2="550" y2="130.00" stroke="black" stroke-width="1.0"/>
+<text x="546" y="134.00" text-anchor="end" font-family="Times New Roman" font-size="12">1.006</text>
+<line x1="555" y1="65.00" x2="925" y2="65.00" stroke="#dddddd" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="555" y1="65.00" x2="550" y2="65.00" stroke="black" stroke-width="1.0"/>
+<text x="546" y="69.00" text-anchor="end" font-family="Times New Roman" font-size="12">1.029</text>
+<line x1="555.00" y1="325" x2="555.00" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="555.00" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">1.0</text>
+<line x1="647.50" y1="325" x2="647.50" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="647.50" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">1.5</text>
+<line x1="740.00" y1="325" x2="740.00" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="740.00" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">2.0</text>
+<line x1="832.50" y1="325" x2="832.50" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="832.50" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">2.5</text>
+<line x1="925.00" y1="325" x2="925.00" y2="330" stroke="black" stroke-width="1.0"/>
+<text x="925.00" y="347" text-anchor="middle" font-family="Times New Roman" font-size="12">3.0</text>
+<line x1="555" y1="95.00" x2="925" y2="95.00" stroke="#777777" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="922" y="90.00" text-anchor="end" font-family="Times New Roman" font-size="11" fill="#555555">Standard IDW</text>
+<polyline points="555.00,288.15 647.50,264.30 740.00,238.98 832.50,214.78 925.00,194.98" fill="none" stroke="#1F77B4" stroke-width="2.0"/>
+<circle cx="555.00" cy="288.15" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="647.50" cy="264.30" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="740.00" cy="238.98" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="832.50" cy="214.78" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<circle cx="925.00" cy="194.98" r="3.5" fill="#1F77B4" stroke="white" stroke-width="0.8"/>
+<polyline points="555.00,290.58 647.50,267.41 740.00,242.98 832.50,219.45 925.00,200.12" fill="none" stroke="#2CA02C" stroke-width="2.0"/>
+<circle cx="555.00" cy="290.58" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="647.50" cy="267.41" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="740.00" cy="242.98" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="832.50" cy="219.45" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<circle cx="925.00" cy="200.12" r="3.5" fill="#2CA02C" stroke="white" stroke-width="0.8"/>
+<polyline points="555.00,292.07 647.50,269.26 740.00,245.27 832.50,222.17 925.00,203.21" fill="none" stroke="#FF7F0E" stroke-width="2.0"/>
+<circle cx="555.00" cy="292.07" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="647.50" cy="269.26" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="740.00" cy="245.27" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="832.50" cy="222.17" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<circle cx="925.00" cy="203.21" r="3.5" fill="#FF7F0E" stroke="white" stroke-width="0.8"/>
+<polyline points="555.00,293.25 647.50,270.68 740.00,246.94 832.50,224.12 925.00,205.38" fill="none" stroke="#9467BD" stroke-width="2.0"/>
+<circle cx="555.00" cy="293.25" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="647.50" cy="270.68" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="740.00" cy="246.94" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="832.50" cy="224.12" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<circle cx="925.00" cy="205.38" r="3.5" fill="#9467BD" stroke="white" stroke-width="0.8"/>
+<polyline points="555.00,295.00 647.50,272.71 740.00,249.31 832.50,226.81 925.00,208.31" fill="none" stroke="#D62728" stroke-width="2.0"/>
+<circle cx="555.00" cy="295.00" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="647.50" cy="272.71" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="740.00" cy="249.31" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="832.50" cy="226.81" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="925.00" cy="208.31" r="3.5" fill="#D62728" stroke="white" stroke-width="0.8"/>
+<circle cx="832.50" cy="219.45" r="6.0" fill="none" stroke="black" stroke-width="2.0"/>
+<text x="840.50" y="211.45" font-family="Times New Roman" font-size="11" fill="black">Selected</text>
+<text x="740.0" y="371" text-anchor="middle" font-family="Times New Roman" font-size="14" font-weight="bold">lambda</text>
+<text x="505" y="195.0" text-anchor="middle" font-family="Times New Roman" font-size="14" font-weight="bold" transform="rotate(-90, 505, 195.0)">Time-mean MAE</text>
+<rect x="805" y="83" width="108" height="148" fill="white" stroke="#999999" stroke-width="0.8" opacity="0.96"/>
+<text x="815" y="101" font-family="Times New Roman" font-size="12" font-weight="bold">eta</text>
+<line x1="815" y1="121" x2="840" y2="121" stroke="#1F77B4" stroke-width="2.0"/>
+<circle cx="827.5" cy="121" r="3.0" fill="#1F77B4" stroke="white" stroke-width="0.6"/>
+<text x="848" y="125" font-family="Times New Roman" font-size="11">0.25</text>
+<line x1="815" y1="141" x2="840" y2="141" stroke="#2CA02C" stroke-width="2.0"/>
+<circle cx="827.5" cy="141" r="3.0" fill="#2CA02C" stroke="white" stroke-width="0.6"/>
+<text x="848" y="145" font-family="Times New Roman" font-size="11">0.50</text>
+<line x1="815" y1="161" x2="840" y2="161" stroke="#FF7F0E" stroke-width="2.0"/>
+<circle cx="827.5" cy="161" r="3.0" fill="#FF7F0E" stroke="white" stroke-width="0.6"/>
+<text x="848" y="165" font-family="Times New Roman" font-size="11">0.75</text>
+<line x1="815" y1="181" x2="840" y2="181" stroke="#9467BD" stroke-width="2.0"/>
+<circle cx="827.5" cy="181" r="3.0" fill="#9467BD" stroke="white" stroke-width="0.6"/>
+<text x="848" y="185" font-family="Times New Roman" font-size="11">1.00</text>
+<line x1="815" y1="201" x2="840" y2="201" stroke="#D62728" stroke-width="2.0"/>
+<circle cx="827.5" cy="201" r="3.0" fill="#D62728" stroke="white" stroke-width="0.6"/>
+<text x="848" y="205" font-family="Times New Roman" font-size="11">1.50</text>
+<circle cx="827.5" cy="221" r="5.0" fill="none" stroke="black" stroke-width="1.5"/>
+<text x="848" y="225" font-family="Times New Roman" font-size="11">Selected</text>
+<text x="490.0" y="395" text-anchor="middle" font-family="Times New Roman" font-size="12">Fixed parameters: p = 2, k = 5, T = 2.0, high quantile = 0.80, alpha_min = 0.6, core ratio = 0.5. Selected setting: lambda = 2.5, eta = 0.5.</text>
+</svg>

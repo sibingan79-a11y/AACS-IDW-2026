@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated manuscript and this software/data repository."
+title: "Adaptive Anomaly-Constrained Compact-Support IDW for Suppressing Localized High-Value Diffusion in Sparse Spatial Fields"
+type: software
+authors:
+  - given-names: Cuiying
+    family-names: Zhou
+  - given-names: Sibin
+    family-names: Gan
+  - given-names: Zhen
+    family-names: Liu
+  - given-names: Tao
+    family-names: Zhou
+  - given-names: Lei
+    family-names: Huang
+year: 2026
+license: MIT
+repository-code: "https://github.com/"
+keywords:
+  - inverse distance weighting
+  - spatial interpolation
+  - compact support
+  - bull's-eye artifacts
+  - sparse spatial fields
+  - AACS-IDW

@@ -1,0 +1,5 @@
+﻿method,dominant_radius_km,component_area_km2,far_field_leakage_area_km2,leakage_ratio,peak_preservation_ratio,component_cell_count,skipped_anomaly_seeds,selected_time,background_threshold,high_gate_H,grid_resolution_km,dominant_radius_km_change_pct,component_area_km2_change_pct,far_field_leakage_area_km2_change_pct,leakage_ratio_change_pct,peak_preservation_ratio_change_pct
+Standard IDW,401.123,170650.0,75300.0,0.4413,0.9926,6826,0,2025-09-24 20:00:00,2.472,5.3,5.0,0.0,0.0,0.0,0.0,0.0
+Radius-only IDW,401.123,102325.0,19925.0,0.1947,0.9925,4093,0,2025-09-24 20:00:00,2.472,5.3,5.0,0.0,-40.04,-73.54,-55.8706,-0.0033
+Attenuation-only IDW,401.123,154350.0,62850.0,0.4072,0.9925,6174,0,2025-09-24 20:00:00,2.472,5.3,5.0,0.0,-9.55,-16.53,-7.7195,-0.0043
+AACS-IDW,401.123,100975.0,19775.0,0.1958,0.9925,4039,0,2025-09-24 20:00:00,2.472,5.3,5.0,0.0,-40.83,-73.74,-55.6173,-0.0063
